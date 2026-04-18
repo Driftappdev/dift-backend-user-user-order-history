@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package reward;
+
+option go_package = "dift_userinfo_go/user-order-history/proto;rewardpb";
+
+message RewardEvent {
+  string user_id = 1;
+  string order_id = 2;
+  string service_type = 3;
+  double amount = 4;
+  int64 reward_point = 5;
+  int64 created_at = 6;
+}
